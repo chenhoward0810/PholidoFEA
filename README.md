@@ -1,21 +1,21 @@
-## PholidoFEA
-Copyright (c) 2026 HE-HSING CHEN
-License: CC-BY-SA-4.0
-Additional permission and exclusions: Legal/DocumentationLicense.md
-Author: HE-HSING CHEN
-Date: 2026-12-17
+# PholidoFEA
+##Copyright (c) 2026 HE-HSING CHEN
+##License: CC-BY-SA-4.0
+##Additional permission and exclusions: Legal/DocumentationLicense.md
+##Author: HE-HSING CHEN
+##Date: 2026-12-17
 
 # PholidoFEA Product Overview
 # 產品簡介 
 
-PholidoFEA is an open-source finite element analysis application for structural and solid mechanics in Rhino. Its command-based workflow connects CAD geometry, model assembly, numerical solution and result interpretation without requiring a Grasshopper definition.
-PholidoFEA 是在 Rhino 中進行結構與固體力學分析的開源有限元素程式。透過原生指令串聯 CAD 幾何、模型組合、數值求解與結果判讀，使用者不必另建 Grasshopper 定義檔。
+- PholidoFEA is an open-source finite element analysis application for structural and solid mechanics in Rhino. Its command-based workflow connects CAD geometry, model assembly, numerical solution and result interpretation without requiring a Grasshopper definition.
+- PholidoFEA 是在 Rhino 中進行結構與固體力學分析的開源有限元素程式。透過原生指令串聯 CAD 幾何、模型組合、數值求解與結果判讀，使用者不必另建 Grasshopper 定義檔。
 
-The name comes from Pholidota, the order of pangolins. The project is designed for engineering studies, teaching, numerical verification and collaborative development.
-名稱源自穿山甲所屬的鱗甲目（Pholidota）。本專案面向工程研究、教學、數值驗證與開源協作開發。
+- The name comes from Pholidota, the order of pangolins. The project is designed for engineering studies, teaching, numerical verification and collaborative development.
+- 名稱源自穿山甲所屬的鱗甲目（Pholidota）。本專案面向工程研究、教學、數值驗證與開源協作開發。
 
-The supported operating platform is Windows 10/11 x64. Development uses Rhino 7 and its IronPython 2.7 front end, with numerical work in an application-local CPython process. Rhino 8/9 are target hosts whose native compatibility still requires validation.
-適用作業平台為 Windows 10／11 x64。目前以 Rhino 7 與內建 IronPython 2.7 開發操作介面，數值工作由程式資料夾內的獨立 CPython 程序執行。Rhino 8／9 為目標主機，原生相容性仍待驗證。
+- The supported operating platform is Windows 10/11 x64. Development uses Rhino 7 and its IronPython 2.7 front end, with numerical work in an application-local CPython process. Rhino 8/9 are target hosts whose native compatibility still requires validation.
+- 適用作業平台為 Windows 10／11 x64。目前以 Rhino 7 與內建 IronPython 2.7 開發操作介面，數值工作由程式資料夾內的獨立 CPython 程序執行。Rhino 8／9 為目標主機，原生相容性仍待驗證。
 
 # Current capabilities
 # 目前支援與特色
