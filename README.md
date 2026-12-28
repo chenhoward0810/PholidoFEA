@@ -1,12 +1,12 @@
 # PholidoFEA
-##Copyright (c) 2026 HE-HSING CHEN
-##License: CC-BY-SA-4.0
-##Additional permission and exclusions: Legal/DocumentationLicense.md
-##Author: HE-HSING CHEN
-##Date: 2026-12-17
+## Copyright (c) 2026 HE-HSING CHEN
+## License: CC-BY-SA-4.0
+## Additional permission and exclusions: Legal/DocumentationLicense.md
+## Author: HE-HSING CHEN
+## Date: 2026-12-17
 
 # PholidoFEA Product Overview
-# 產品簡介 
+## 產品簡介 
 
 - PholidoFEA is an open-source finite element analysis application for structural and solid mechanics in Rhino. Its command-based workflow connects CAD geometry, model assembly, numerical solution and result interpretation without requiring a Grasshopper definition.
 - PholidoFEA 是在 Rhino 中進行結構與固體力學分析的開源有限元素程式。透過原生指令串聯 CAD 幾何、模型組合、數值求解與結果判讀，使用者不必另建 Grasshopper 定義檔。
@@ -18,7 +18,7 @@
 - 適用作業平台為 Windows 10／11 x64。目前以 Rhino 7 與內建 IronPython 2.7 開發操作介面，數值工作由程式資料夾內的獨立 CPython 程序執行。Rhino 8／9 為目標主機，原生相容性仍待驗證。
 
 # Current capabilities
-# 目前支援與特色
+## 目前支援與特色
 
 - Models linked to CAD. Named meshes retain their source geometry and separate records for materials, sections, boundaries and assemblies. Source changes can be identified before rebuilding or solving.
 - 與 CAD 關聯的模型。具名網格保留來源幾何，材料、截面、邊界與組合關係分別記錄，可在重建網格或求解前辨識來源變更。
